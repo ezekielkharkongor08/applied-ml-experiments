@@ -1,0 +1,32 @@
+# Raw datasets & downloaded data paths
+**/data/*.csv
+**/data/*.xlsx
+**/data/*.xls
+**/data/*.parquet
+**/data/*.tsv
+**/data/*.zip
+*.csv
+!01-lung-cancer-radiomics-classification/outputs/cancer_subtype_correlations.csv
+
+# Serialized models & deployment artifacts
+*.pickle
+*.pkl
+*.joblib
+*.h5
+**/models/*.json
+
+# Local scratch & unversioned documents
+IDA Project/
+*.docx
+tempCodeRunnerFile*
+
+# Jupyter & Python environments
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
