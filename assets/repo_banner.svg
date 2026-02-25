@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Applied Machine Learning Experiments">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="10" height="300" rx="5" fill="url(#accentGrad)"/>
+
+  <!-- Subtle decorative sparklines on right -->
+  <g opacity="0.22" stroke="#38BDF8" stroke-width="1.5" fill="none">
+    <line x1="880" y1="60" x2="1150" y2="60"/>
+    <line x1="880" y1="120" x2="1150" y2="120"/>
+    <line x1="880" y1="180" x2="1150" y2="180"/>
+    <line x1="880" y1="240" x2="1150" y2="240"/>
+  </g>
+  <polyline points="885,220 930,195 975,205 1020,150 1065,135 1110,85 1148,70"
+            fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="885,235 930,225 975,188 1020,192 1065,160 1110,128 1148,112"
+            fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <circle cx="1148" cy="70" r="5" fill="#38BDF8"/>
+  <circle cx="1148" cy="112" r="4.5" fill="#34D399"/>
+
+  <!-- Title & Subtitle -->
+  <text x="52" y="92" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700">
+    Applied Machine Learning Experiments
+  </text>
+  <text x="52" y="132" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="16.5">
+    Tabular Case Studies in Clinical Oncology, Epidemiological Risk Auditing, Housing Valuation &amp; Credit Risk
+  </text>
+
+  <!-- 4 Domain Badges -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="52" y="176" width="188" height="46" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="146" y="204" text-anchor="middle" fill="#E0F2FE">01 Lung Radiomics</text>
+
+    <rect x="256" y="176" width="196" height="46" rx="8" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="354" y="204" text-anchor="middle" fill="#E0E7FF">02 Cancer Risk Audit</text>
+
+    <rect x="468" y="176" width="192" height="46" rx="8" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+    <text x="564" y="204" text-anchor="middle" fill="#D1FAE5">03 Housing Valuation</text>
+
+    <rect x="676" y="176" width="176" height="46" rx="8" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+    <text x="764" y="204" text-anchor="middle" fill="#FEF3C7">04 Credit Risk</text>
+  </g>
+
+  <text x="52" y="264" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    scikit-learn  |  XGBoost  |  imbalanced-learn (SMOTE / SMOTEENN)  |  Pandas  |  GridSearchCV &amp; RandomizedSearchCV
+  </text>
+</svg>

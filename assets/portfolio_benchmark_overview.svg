@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Observed Benchmark Summary">
+  <rect width="1200" height="540" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="600" y="38" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">
+    Cross-Project Observed Model Benchmarks
+  </text>
+
+  <!-- Card 1: Lung Cancer Radiomics -->
+  <rect x="28" y="60" width="560" height="218" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="48" y="88" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    01. Lung Cancer Radiomics (Observed Test Accuracy)
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">
+    <text x="48" y="122">LogReg + SMOTE (Presence)</text>
+    <rect x="240" y="109" width="268" height="18" rx="4" fill="#3B82F6"/>
+    <text x="516" y="122" font-weight="700">86.63%</text>
+
+    <text x="48" y="156">Random Forest (Presence)</text>
+    <rect x="240" y="143" width="268" height="18" rx="4" fill="#2563EB"/>
+    <text x="516" y="156" font-weight="700">86.62%</text>
+
+    <text x="48" y="190">XGBoost + SMOTE (Presence)</text>
+    <rect x="240" y="177" width="267" height="18" rx="4" fill="#1D4ED8"/>
+    <text x="515" y="190" font-weight="700">86.13%</text>
+
+    <text x="48" y="224">Balanced RF + SMOTE</text>
+    <rect x="240" y="211" width="265" height="18" rx="4" fill="#0EA5E9"/>
+    <text x="513" y="224" font-weight="700">85.54%</text>
+
+    <text x="48" y="258">RF + SMOTE (4-Class Subtype)</text>
+    <rect x="240" y="245" width="149" height="18" rx="4" fill="#6366F1"/>
+    <text x="397" y="258" font-weight="700">48.05%</text>
+  </g>
+
+  <!-- Card 2: Global Cancer OvR Accuracy Paradox -->
+  <rect x="612" y="60" width="560" height="218" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="632" y="88" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    02. Global Cancer OvR (Brain): Accuracy vs Minority F1
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#334155">
+    <text x="632" y="122">Baseline (Balanced RF)</text>
+    <rect x="790" y="109" width="216" height="14" rx="3" fill="#38BDF8"/>
+    <text x="1014" y="121" font-weight="700">Acc 90.07% | F1 0.00</text>
+
+    <text x="632" y="158">SMOTE (Scaled)</text>
+    <rect x="790" y="145" width="204" height="10" rx="3" fill="#38BDF8"/>
+    <rect x="790" y="157" width="19" height="8" rx="2" fill="#F59E0B"/>
+    <text x="1014" y="158" font-weight="700">Acc 85.15% | F1 0.08</text>
+
+    <text x="632" y="196">SMOTEENN (Scaled)</text>
+    <rect x="790" y="183" width="150" height="10" rx="3" fill="#38BDF8"/>
+    <rect x="790" y="195" width="38" height="8" rx="2" fill="#F59E0B"/>
+    <text x="1014" y="196" font-weight="700">Acc 62.44% | F1 0.16</text>
+
+    <text x="632" y="234">SMOTETomek (Scaled)</text>
+    <rect x="790" y="221" width="204" height="10" rx="3" fill="#38BDF8"/>
+    <rect x="790" y="233" width="20" height="8" rx="2" fill="#F59E0B"/>
+    <text x="1014" y="234" font-weight="700">Acc 85.14% | F1 0.08</text>
+
+    <text x="632" y="264" fill="#64748B" font-size="11.5">
+      Signal Audit: K-Means vs Cancer_Type Chi-square p = 0.5793 (independent labels)
+    </text>
+  </g>
+
+  <!-- Card 3: California Housing Valuation -->
+  <rect x="28" y="298" width="560" height="218" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="48" y="326" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    03. California Housing Valuation (Holdout R2 on log_mhv)
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">
+    <text x="48" y="362">XGBoost (GridSearchCV)</text>
+    <rect x="240" y="349" width="268" height="18" rx="4" fill="#059669"/>
+    <text x="516" y="362" font-weight="700">0.8387</text>
+
+    <text x="48" y="398">Random Forest (GridSearchCV)</text>
+    <rect x="240" y="385" width="262" height="18" rx="4" fill="#10B981"/>
+    <text x="510" y="398" font-weight="700">0.8199</text>
+
+    <text x="48" y="434">Linear Regression</text>
+    <rect x="240" y="421" width="216" height="18" rx="4" fill="#34D399"/>
+    <text x="464" y="434" font-weight="700">0.6740</text>
+
+    <text x="48" y="470">Ridge Regression</text>
+    <rect x="240" y="457" width="216" height="18" rx="4" fill="#6EE7B7"/>
+    <text x="464" y="470" font-weight="700">0.6739</text>
+  </g>
+
+  <!-- Card 4: Loan Approval Credit Risk -->
+  <rect x="612" y="298" width="560" height="218" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="632" y="326" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    04. Loan Approval Credit Risk (7-Fold CV Holdout Accuracy)
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">
+    <text x="632" y="362">Decision Tree</text>
+    <rect x="815" y="349" width="290" height="18" rx="4" fill="#D97706"/>
+    <text x="1113" y="362" font-weight="700">100.00%</text>
+
+    <text x="632" y="398">Random Forest</text>
+    <rect x="815" y="385" width="289" height="18" rx="4" fill="#F59E0B"/>
+    <text x="1112" y="398" font-weight="700">99.76%</text>
+
+    <text x="632" y="434">Logistic Regression</text>
+    <rect x="815" y="421" width="272" height="18" rx="4" fill="#FBBF24"/>
+    <text x="1095" y="434" font-weight="700">93.83%</text>
+
+    <text x="632" y="470">Bernoulli Naive Bayes</text>
+    <rect x="815" y="457" width="250" height="18" rx="4" fill="#FCD34D"/>
+    <text x="1073" y="470" font-weight="700">86.09%</text>
+  </g>
+</svg>
