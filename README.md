@@ -118,7 +118,7 @@ flowchart LR
 ### 1. Clone & Set Up Environment
 
 ```bash
-git clone https://github.com/<your-username>/applied-ml-experiments.git
+git clone https://github.com/ezekielkharkongor08/applied-ml-experiments.git
 cd applied-ml-experiments
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
